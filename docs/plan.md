@@ -1,70 +1,90 @@
 # Kế hoạch: bản đồ và cảnh báo trên Peugeot 2008, tốn ít tiền nhất
 
-23/12/2026 · bản 2, viết lại theo hướng tiết kiệm nhất · chờ bạn duyệt, chưa viết app
+23/12/2026 · bản 3, thêm phần tìm lỗi sau lần cắm đầu chưa lên · chưa viết app
 
 ## Tóm tắt
 
-**Khoan mua hộp.** Điện thoại của bạn có thể làm thay việc của hộp. Cắm nó vào cổng USB của xe: màn zin mà hiện được Android Auto
-(tính năng đưa điện thoại Android lên màn hình xe) thì bản đồ và cảnh báo camera, tốc độ nằm ngay trên màn đó, **0₫**. Tôi chưa
-chắc xe và điện thoại của bạn nhận nhau, nên việc đầu tiên là [thử cắm 15 phút](#thử-cắm-15-phút).
+**Khoan mua hộp.** Lần cắm đầu, màn xe chưa lên Android Auto (tính năng đưa điện thoại Android lên màn hình xe). Chưa biết hỏng ở cáp, ở
+điện thoại hay ở xe, và một lần không lên chưa có nghĩa là không được. [Cắm lại theo ba bước](#cắm-chưa-lên-tìm-chỗ-hỏng), rồi tra bảng
+xem máy nào lên được màn xe:
 
-| Màn xe hiện gì | Làm gì | Tốn |
-|---|---|---|
-| Android Auto | Dùng app miễn phí có sẵn, AI Maps hoặc Waze, ngay trên màn xe | 0₫ |
-| Chỉ có CarPlay (tính năng tương tự, dành cho iPhone) | Nhà có iPhone thì cắm iPhone. Không có thì hỏi hãng có bật được Android Auto không, cùng lắm mới mua cục chuyển Carlinkit 4.0 | 0₫, hoặc khoảng 0,8–1,4 triệu |
-| Không có cả hai | Để điện thoại trên giá đỡ, mở AI Maps, hoặc Google Maps kèm VietDi, nghe bằng loa điện thoại | khoảng 100.000₫ |
+| Máy lên được | Nghĩa là | Làm gì | Tốn |
+|---|---|---|---|
+| Máy của bạn | Xong | Dùng app miễn phí có sẵn: AI Maps hoặc Waze | 0₫ |
+| Samsung hoặc Pixel đi mượn, máy của bạn thì không | Hỏng ở điện thoại của bạn | Nhắn tôi soát lại cài đặt một lượt. Vẫn không được thì để một máy Android thừa trong xe, nhà không có thì mua [máy cũ](mua-hop.md#máy-cũ-để-hẳn-trong-xe) | 0₫, hoặc khoảng 1,3–1,6 triệu |
+| Chỉ iPhone | Xe có CarPlay (tính năng tương tự, dành cho iPhone), còn Android Auto thì thiếu hoặc đang tắt | Nhà có iPhone thì cắm iPhone. Không có thì mua [cục chuyển hoặc hộp](mua-hop.md) | 0₫; cục chuyển khoảng 0,8–1,4 triệu; hộp từ khoảng 2,3 triệu |
+| Không máy nào | Sai cổng, màn xe treo, hoặc xe không có cả hai | Nhờ xưởng Peugeot kiểm tra. Trong lúc đó để điện thoại trên giá đỡ, nghe cảnh báo bằng loa điện thoại | khoảng 100.000₫ |
 
-**Mua hộp là đúng khi** bạn đã cắm iPhone và thấy CarPlay hiện, vì hộp chỉ chạy trên xe có CarPlay cắm dây, **và** bạn muốn xem YouTube
-lúc đỗ, chạy app bất kỳ trên màn xe, hoặc cách dùng điện thoại không ổn. Hộp mới dùng được có giá 2,3–3,1 triệu ở các trang không ghi
-ngày, 3,5–3,8 triệu ở trang ghi tháng 10/2026; xem [phiếu mua](mua-hop.md). Tự chế hộp thì riêng linh kiện đã 3,6–5,1 triệu, nên tôi bỏ
-hẳn hướng đó.
+Bạn muốn xem YouTube lúc đỗ hoặc chạy app bất kỳ trên màn xe thì cũng nên mua hộp, miễn là đã cắm iPhone và thấy CarPlay hiện. Hộp mới
+dùng được có giá 2,3–3,1 triệu ở các trang không ghi ngày, 3,5–3,8 triệu ở trang ghi tháng 10/2026. Tự chế hộp thì riêng linh kiện đã
+3,6–5,1 triệu, nên tôi bỏ hẳn hướng đó.
 
 **App riêng của bạn để sau cùng.** Chỉ khi các app miễn phí không đạt, tôi mới
 [thêm giọng nói vào gnavigator](#nếu-app-có-sẵn-chưa-vừa-ý). Vẫn 0₫, phần của Claude dưới một giờ.
 
-## Thử cắm, 15 phút
+## Cắm chưa lên: tìm chỗ hỏng
 
-**Ở nhà:**
+Làm lần lượt, lên lúc nào thì dừng lúc đó.
 
-- Từ CH Play, cập nhật [Android Auto](https://play.google.com/store/apps/details?id=com.google.android.projection.gearhead) lên bản mới
-  nhất, vì bản cũ có [chứng chỉ hết hạn 31/12/2026](https://github.com/prototux/AARE/blob/main/docs/certificates.md). Cài thêm
-  [AI Maps](https://play.google.com/store/apps/details?id=vn.aimap.android.app) và
-  [Waze](https://play.google.com/store/apps/details?id=com.waze).
-- Mở Cài đặt → Ứng dụng → Android Auto. Có nút "Tắt", "Vô hiệu hoá" hoặc dòng "Gỡ cài đặt bản cập nhật" là dấu hiệu tốt. Chỉ có nút "Gỡ cài
-  đặt" như app thường là dấu hiệu xấu, máy có thể không lên được màn xe; mượn thêm một máy Samsung hoặc Pixel mang theo.
+### 1. Ở nhà: chuẩn bị điện thoại và cáp
 
-**Ở xe, đỗ ngoài trời, máy nổ:**
+1. Từ CH Play, cài hoặc cập nhật [Android Auto](https://play.google.com/store/apps/details?id=com.google.android.projection.gearhead) lên
+   bản mới nhất, vì bản cũ có [chứng chỉ hết hạn 31/12/2026](https://github.com/prototux/AARE/blob/main/docs/certificates.md). Cài thêm
+   [AI Maps](https://play.google.com/store/apps/details?id=vn.aimap.android.app) và
+   [Waze](https://play.google.com/store/apps/details?id=com.waze).
+2. Gõ "Android Auto" vào ô tìm của Settings, mở trang cài đặt của nó và đồng ý mọi quyền nó hỏi. Đang bật VPN thì tắt.
+3. Điện thoại bản nội địa Trung Quốc có thể còn một công tắc Android Auto riêng, nằm khuất trong Settings. Tôi ghi đường vào trong khung
+   chat. Không thấy công tắc thì bỏ qua, chưa có nghĩa là máy không chạy được.
+4. Trong Bluetooth của điện thoại, bấm quên chiếc xe. Lát nữa ra xe ghép lại.
+5. Thử cáp: cắm điện thoại vào máy tính, kéo thanh thông báo xuống, bấm dòng về USB, chọn "File transfer / Android Auto", rồi chép một tấm
+   ảnh. Không chép được thì nhiều khả năng là cáp chỉ sạc. Mượn hoặc mua một
+   [cáp dữ liệu dưới 1 m](https://cellphones.com.vn/cap-usb-a-to-type-c-ugreen-us284-1m.html), khoảng 50.000–130.000₫. Lúc này chỉ nên
+   mua đúng món này.
 
-1. Cắm điện thoại vào cổng USB phía trước, **bên phải**, bằng cáp ngắn loại truyền được dữ liệu. Cổng đúng có hình điện thoại hoặc hình
-   cây đinh ba, thường là cổng to (USB-A); cổng có hình cục pin chỉ để sạc. Xe đầu mới từ 2025, màn 10 inch, thì không cần cáp: ghép
-   Bluetooth với xe rồi bấm đồng ý Android Auto.
-2. Mở khoá điện thoại. Máy hỏi dùng USB làm gì thì chọn "Truyền tệp / Android Auto"; không hỏi thì vuốt thanh thông báo xuống, bấm vào
-   dòng về USB. Đồng ý các câu hỏi hiện ra.
-3. Trên màn xe, mở mục Điện thoại (Telephone) rồi tìm Android Auto. Xe có bản đồ sẵn thì vào Ứng dụng → Kết nối
-   (Applications → Connectivity).
-4. Hiện lên rồi thì mở Google Maps, AI Maps, Waze từng cái, chọn một điểm đến và bấm đi, nghe xem tiếng có ra loa xe không.
-5. Không hiện thì đổi từng thứ một: cáp khác, rồi máy Samsung hoặc Pixel, rồi một chiếc iPhone kèm cáp của nó. Không mượn được iPhone thì
-   nhờ cửa hàng bán cục chuyển cắm thử.
+### 2. Ở xe: cắm lại máy của bạn
 
-| Thấy gì | Nghĩa là gì, làm gì |
-|---|---|
-| Có hình, có tiếng | Xong, sang bước [lái thử](#lái-thử-app-có-sẵn) |
-| Có hình, không có tiếng | Vặn to đúng lúc app đang nói, vì tiếng dẫn đường có mức âm lượng riêng. Vẫn im thì nhắn tôi |
-| Hiện rồi rớt, hoặc màn đen | Thường do cáp hoặc điện thoại: đổi cáp ngắn hơn, rồi thử máy khác. Riêng Google Maps đen mà app khác vẫn hiện là [lỗi đang có của Android Auto](https://www.androidauthority.com/android-auto-maps-black-screen-fix-3744102/) |
-| Máy khác hiện, máy bạn không | Lỗi ở điện thoại của bạn. Mượn máy kia dùng tạm và nhắn tôi trước khi mua máy khác: có [app mã nguồn mở](https://github.com/twinksoftware/Gearslip) làm thay Android Auto, miễn phí nhưng còn thử nghiệm |
-| Chỉ iPhone cắm dây hiện | Xe chỉ có CarPlay. Gọi xưởng dịch vụ Peugeot hỏi có bật được Android Auto không, rồi mới tính [cục chuyển](mua-hop.md#carlinkit-40-mã-cpc200-cp2a) |
-| Đổi cáp rồi mà không máy nào hiện | Xe không có cả hai. Đừng mua cục chuyển hay hộp |
+Đỗ yên, máy nổ.
 
-**Nhắn lại cho tôi:** năm sản xuất, màn hình 7 hay 10 inch, máy nào hiện được gì. Ảnh thì gửi trong khung chat, đừng tải lên trang
-GitHub này vì ai cũng xem được.
+1. Cắm vào cổng USB to (USB-A) phía trước, thường ở **bên phải**. Các cổng khác thường chỉ sạc. Xe đầu mới từ 2025 có
+   thể chỉ có cổng USB-C, nhưng cũng có thể nối không cần dây: ghép Bluetooth lại rồi bấm đồng ý Android Auto.
+2. Mở khoá điện thoại, bật Bluetooth, rồi lại chọn **"File transfer / Android Auto"** trong thanh thông báo. Nhiều máy cứ cắm vào là về
+   chế độ chỉ sạc, và khi đó màn xe có thể không nhận ra gì.
+3. Trên màn xe bấm Telephone (Điện thoại), rồi tìm Android Auto. Xe có bản đồ sẵn thì vào Applications → Connectivity.
+4. Lên rồi thì mở Google Maps, AI Maps, Waze từng cái, chọn một điểm đến và bấm đi, nghe xem tiếng có ra loa xe không. Xong thì sang phần
+   [lái thử](#lái-thử-app-có-sẵn).
+
+Chưa lên thì:
+
+- **Chụp cả màn xe lẫn màn điện thoại** lúc đang cắm, vì dòng chữ hiện ra là manh mối tốt nhất. Gửi ảnh trong khung chat, đừng tải lên trang
+  GitHub này vì ai cũng xem được.
+- **Khởi động lại cả hai bên** rồi cắm lại. Trên xe, giữ nút hình điện thoại khoảng 10 giây tới khi màn tắt rồi lên lại; có xe thì là nút
+  hình nốt nhạc. Hiện ra một menu lạ thì thoát ra, đừng đổi gì. Một chủ xe 2008
+  [đổi sáu cáp vẫn không được, reset màn xe mới lên](https://www.2008ownersclub.co.uk/threads/android-auto-not-working.5143/).
+- **Thấy "Communication error 22"** thì [hỏng ở phần mềm điện thoại](https://gitlab.e.foundation/e/backlog/-/issues/5658), đổi cáp không
+  ích gì. Vẫn làm tiếp bước 3 để biết xe có nhận máy khác không.
+
+### 3. Vẫn chưa lên: mượn máy khác, cắm cùng cổng
+
+1. Mượn **Samsung hoặc Pixel** trước, tốt nhất là máy đã từng chạy Android Auto trên xe khác. Dùng đúng sợi cáp vừa thử.
+2. Máy đó cũng không lên thì mượn **iPhone**, nhớ bật Siri. iPhone 15 trở lên dùng chung cáp USB-C. Sắp mua hộp, cục chuyển hay iPhone cũ
+   thì bước này là bắt buộc.
+3. Không máy nào lên mà xe màn 7 inch lắp trong nước: bảng thông số của hãng ghi xe này có CarPlay, nên nhờ xưởng dịch vụ Peugeot làm cho
+   CarPlay chạy đã. Hỏi luôn họ có bật được Android Auto không, giá bao nhiêu.
+
+Lên mà không có tiếng thì vặn to đúng lúc app đang nói, vì tiếng dẫn đường có mức âm lượng riêng. Riêng Google Maps đen mà app khác vẫn hiện
+là [lỗi đang có của Android Auto](https://www.androidauthority.com/android-auto-maps-black-screen-fix-3744102/).
 
 ### Đoán trước theo đời xe
 
 | Xe | Android Auto trên màn zin |
 |---|---|
-| Từ 2025, đầu xe mới, màn 10 inch | [Có, không cần dây](https://autopro.com.vn/peugeot-2008-moi-ra-mat-viet-nam-2-phien-ban-thiet-ke-moi-them-cong-nghe-an-toan-ban-cu-ban-song-song-duoc-nang-cap-trang-bi-177250214130455863.chn) |
+| Từ 2025, đầu xe mới, màn 10 inch | Nhiều khả năng có. [Báo viết](https://autopro.com.vn/peugeot-2008-moi-ra-mat-viet-nam-2-phien-ban-thiet-ke-moi-them-cong-nghe-an-toan-ban-cu-ban-song-song-duoc-nang-cap-trang-bi-177250214130455863.chn) là có và không cần dây, nhưng [trang của THACO](https://thacoauto.vn/en/booking-online/new-peugeot-2008-premium) lại ghi CarPlay và MirrorLink |
 | Lắp trong nước từ cuối 2020, màn 7 inch | Chưa chắc. [Bảng thông số của hãng](https://www.peugeotvietnam.vn/content/dam/peugeot/vietnam/brochure-211123/Brochure-peugeot-2008.pdf) chỉ ghi CarPlay và MirrorLink, [tin bán xe cũ của chính THACO](https://usedcars.thacoauto.vn/san-pham/peugeot-2008-gt-line-2022-cam) lại ghi có Android Auto |
 | Nhập nguyên chiếc khoảng 2015, máy 1.6 | Nhiều khả năng không có, CarPlay cũng không |
+
+Muốn đoán thêm thì chụp trang Settings → Configuration → System configuration → System info trên màn xe gửi tôi. Theo
+[kinh nghiệm trên diễn đàn](https://frenchcarforum.co.uk/forum/viewtopic.php?t=81068&start=1350), chữ cái sau ba chữ số cho biết màn có phần
+cứng cho CarPlay và Android Auto hay không. Hãng không công bố điều này, nên đừng mua hay bỏ món gì chỉ vì chữ cái đó.
 
 ## Lái thử app có sẵn
 
@@ -126,8 +146,8 @@ gnavigator đã tính được giới hạn tốc độ và camera ở Hà Nội
 - Chưa có gì được thử trên xe, trên điện thoại của bạn hay với Android Auto thật. Phần lớn trang bán hàng và diễn đàn tôi chỉ đọc được đoạn
   trích trong kết quả tìm kiếm.
 - Chưa thấy chủ Peugeot 2008 nào ở Việt Nam kể Android Auto chạy hay không chạy.
-- Báo Trung Quốc viết một bản cập nhật năm 2025 đã thêm Android Auto cho điện thoại nội địa như của bạn, nhưng tôi chưa thấy ai kể đã cắm
-  đúng đời máy này vào xe thật.
+- Báo Trung Quốc viết một bản cập nhật năm 2025 đã thêm Android Auto cho điện thoại nội địa như của bạn. Nhưng trên voz, với các máy cùng
+  kiểu, người kể dùng được, người kể không, và tôi chưa thấy ai kể đã cắm đúng đời máy này vào xe thật.
 - Bộ Xây dựng đang [sửa quy định tốc độ tối đa](https://vnexpress.net/de-xuat-tang-giam-toc-do-toi-da-mot-so-tuyen-duong-5146119.html). Khi
   đổi thật thì dữ liệu của mọi app, kể cả gnavigator, có thể sai một thời gian.
 
